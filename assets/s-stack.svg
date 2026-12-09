@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="STACK">
+<title>STACK</title>
+<defs>
+<style>
+@font-face{font-family:'KMONOB';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAMAABAAAAAABVgAAAKoAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVEwAVBEICoMwgmMBNgIkAxALEAAEIAVsByAMBxvnA0AuB+KxM1SlpZOZrC0uRLee+qM5E0zEA7XG7+3efXHBk4pF8+qVIZkkSJ4IWayaNEgM5z8/7j1fTqr0fd+cjDTnhcSSXIJLWShqC0TYYa3jYyZN53YIhRLJlJCOZoMqzGQBZc3/wrJ1pz/c8OIpZAkVYBpIxmHz6PMsOkgHSjjAgDS94TP/0mRKYUBAMSAKghxBQKFmrcK0Un07xFLIAAIK9eoXHW3KfSPri9D5kJzGVdx75BDP6irAXDUOGxAIk4BIAbqBypwpgKtotyz5+V8k/8JgBIi98T3at7WaL6JaRLd4aGp6nQN27x+Z56gEqXoRQm58DnEVEH8jEcRQDgKISFAtEdRKahIoli9KtZssr057hhrazrLPErPH2UMB9YOQUQbyQCkKcAzcA5CCRBRiQ2mS5Be0lwzKL8opSbcoBNvm5LKNsgFpp7S9T9Z59brx8svmzRevX4fkzH9TdK5fKTxzC89u8fQpOvdC0el6WZRTFIvWyrp7pL1Srj11Fp3udjwzR6wY9gjLUS6nx/Dlr69gsjCUKEzXfN18vz5c8fT/IFzoevTu2uN3p/t6kf5iApeDrmyBXq9c8GRYwYxpFhnOpfKRoWlWKk+y6FD+kE0QbVCaNokm6TAbHZlkmPf+hHed9Xp9/f1j5y5NWp6Fu2Dugj/WrzxwZwKR0IueuyNLNR3q/pWWVLhv0l+a3ZtH3wnnMvkHHJajPSu0neq+5bZUfHCO8Cvu/7efOwAC4oi0pXDX90ZL/MlPkq/w4dtX4Ivv1pX9jaPjR0GuCAIv1hVXwagtjj4huCeuQi+jWepFDUVAnkESEFDKMQVPSAtE+VQsUCy/zu1gGVW/tFyhdlMsmTeuy4QZU6atq1o3Yt6MMa2WLBixiAdkCWyTP5bsB+kF) format('woff2');}
+.fMONOB{font-family:'KMONOB','Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;font-weight:700;}
+
+</style>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ec4899"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></linearGradient>
+</defs>
+
+<rect x="0" y="12" width="112" height="40" rx="20" fill="#ec4899" fill-opacity=".1" stroke="#ec4899" stroke-opacity=".5"/>
+<circle cx="22" cy="32" r="5" fill="#ec4899"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="36" y="37.5" class="fMONOB" font-size="15" fill="#ec4899" letter-spacing="3">STACK</text>
+<rect x="128" y="31" width="1072" height="2" fill="url(#l)" opacity=".6"/>
+
+</svg>

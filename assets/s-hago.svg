@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="LO QUE HAGO">
+<title>LO QUE HAGO</title>
+<defs>
+<style>
+@font-face{font-family:'KMONOB';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAANMABAAAAAABjwAAALzAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVEwAbBEICoRsg2kBNgIkAxYLFgAEIAVsByAMBxuLBECeg3Hj3FziEhHKRdl6stj12et4+H7t9dy3G9r/i4gOWSW6Cm2S+k5VWQHgeKLxCI7+/3HvHawEvfdJTkg7y4woYQkMcc5rC835DwuQ/4VlI6dq7wFu/As9lKb0jrUbXp7QMqClghXY+Xg+2NNNaILTbeKxoyOQ0japx7M3ECgDkhCqhUChs65itlCuh2o5/AcIFPrqLynqNdZ68kno1oGW52ll6YUKUn1aCWBRND7Ww0KwARI1XB/eYOFMAAd1tyz7+fdI9icGIyD1Te/orkII1RJaS+gt7QiF8yXA15cvKGkScu0liMp0g7QSIH1BJqRoDgIkZGgtE2gttxJoqblM0t0MAmJyKhqG/zjlRX7h/3t33HTDVZddcr5gmhD/aYYqnNsaTXERHwA5yCQBMN01yLOsuqbcu1zZsml309ZSRZN8c0PF1lh93YY6R62xVm+rM549793/2E82lc27b6p//hzZ3hcvpYZnT4q9j2vrH0La86iu4UlJFFGy5+ljqaKUSlkpL7IiZUPzOi+pvOUVSVZf07N8Ym+/kFWIl1lhS1olFaX8Oifc/qn19dHXjhFTNNb/IOoU9Lr8dnrl1Va/M3fLwzHb7k/eP9hs6chIo/LayteX6iZdddd2P0+qg9kaYRiT3Vwmj+wKY6EoiCku3gYOIFRALLSIUAhJ1+Jf59wJ7iCGJa939nnos3P0ZjzMEMKs7cQ8TNYIg5jo5jK5RFEhFAVSksMCArsnEBExMQEhAmYiIRyfr7uwKj+pnBsiULwcKo/iDn2hfZaHS+WSvZSlh59dOIyoeHdh5C6eiJZgsia2lA/UbtTgCQvzElyzURtYzANAII3NAzsPPjc0o/+uzrJ38Obx8QPwduqrE3r9X5wI6UOolEDQAGlayRN6VQjuBQdYXbsgphAa5RM3aZ5xi7CswkxlIq+RVJOJgrLqwUoGbIa2/qfNFbqbKSXOzyQgIiQsTyLPIy7CRyslwSOpDPifhdf0X4n/n+8DAA==) format('woff2');}
+.fMONOB{font-family:'KMONOB','Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;font-weight:700;}
+
+</style>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
+</defs>
+
+<rect x="0" y="12" width="184" height="40" rx="20" fill="#8b5cf6" fill-opacity=".1" stroke="#8b5cf6" stroke-opacity=".5"/>
+<circle cx="22" cy="32" r="5" fill="#8b5cf6"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="36" y="37.5" class="fMONOB" font-size="15" fill="#8b5cf6" letter-spacing="3">LO QUE HAGO</text>
+<rect x="200" y="31" width="1000" height="2" fill="url(#l)" opacity=".6"/>
+
+</svg>

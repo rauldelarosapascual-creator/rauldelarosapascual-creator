@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="SOBRE MÍ">
+<title>SOBRE MÍ</title>
+<defs>
+<style>
+@font-face{font-family:'KMONOB';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAO8ABAAAAAABpwAAANhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbIBwqBmA/U1RBVEwAZBEICoU8hDgBNgIkAywLGAAEIAVsByAMBxvuBCAuCmxwR0G9dZ6cjOIZRBOu+u214uH5NT/PfW+STWbyl4kLTHZBF0HIsgKgVBKqVn3weY7lv2oqvmVcZtpwZ4sCH3jk82nqLEFnwLluE5pAFtrAGscJkjZdf3OVvr3Y938Z7OT8/y28ulRvvzShf/tPaUJB7IVao97GAxzBgLUmWP3EghGMBYBj7moFH7Vlzg4lT9gItABJEpJQaAiB0kijxcbN3ijoCugBCJQmmyqFLMe9+oJpH6JAcL1IR9PrqJFOkUfBDnd/nGs31kKiycwzDLavBzyFsT7Ond1PcmfMRECanNpgrJoQGhIGSpgo3XZZc0rAD5gfT+gjFIZKEPX0OqSjkP4BWUjRFwRIyBgoCwxU2Av66itjrPVsfAIinnuARPi9Pb/b2mjQ0QQxCdFDH0IlNZgmfUi0XFony5RgXBJyoyLnAc1mqzWqP7dPc0ZR1TqKCztqF1/FrmrV6Zf7n1+V8e7L9xwGxUc8cC9dYmWktXQrq6hyGR3KVOEfOfR4MejBaswRVlHGAx+TjTnKPP74a4wLTr2/iQxHq9NIe7r/+dXh049auJenruK/bW7Lg1uPMY+XKe9no5bGV/e/oPhh8eESiHVih0p6z9H9+0WHTovlXUdYB49/1O1z5q1rDP8zlq9jV/t75V3VxM6aw720Q167f3k7oDKocs1d17DRUnxJC/60K2rV3Rk7e1+8GMl2f82Ke+pq0Yt1DdLXXvx37XPOKyjb+eZfy+9HjnxPN/yat2/5Uazd0uuW8oolpeS4mrQxLm3cXLtt8SdmNDdfKpUXzXpzsmjC7qiNeZMB1f5yTyKX6KUyiUQm1Uvs8LZ/266UaYpmp7P3Ei84E45LiU/tRVfSwmvlSmw0d1yzo85y75ll3FXKn+hJl84BQYyfHYX0ikx9x97e6yJzz9pQspNbXZzZh4VxfmYY0WvyHQlaE6a3DqIbTiNNllFXjtaA4xDd+UUE0uLi36Y+7zzeyv8aOf8G/PDFC4/Ar6u/by3t+T/NCkf1GRA8pEg6GsB1714gWLlKR6XF61NI0mlQghO8oPok4A2BygxZX2k5B2Rcsx5JFM10g6FW0NKYr09BH3pgqq/yYX2tga6qhJqWhqYpl6mSrpaKsIGekj4S0JNdBOt8mejpxVkAAAA=) format('woff2');}
+.fMONOB{font-family:'KMONOB','Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;font-weight:700;}
+
+</style>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+</defs>
+
+<rect x="0" y="12" width="148" height="40" rx="20" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".5"/>
+<circle cx="22" cy="32" r="5" fill="#22d3ee"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="36" y="37.5" class="fMONOB" font-size="15" fill="#22d3ee" letter-spacing="3">SOBRE MÍ</text>
+<rect x="164" y="31" width="1036" height="2" fill="url(#l)" opacity=".6"/>
+
+</svg>

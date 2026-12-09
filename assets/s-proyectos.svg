@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="PROYECTOS">
+<title>PROYECTOS</title>
+<defs>
+<style>
+@font-face{font-family:'KMONOB';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAANkABAAAAAABlwAAAMLAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVEwAXBEICoUchBIBNgIkAxYLFgAEIAVsByAMBxukBAAeh7F7pCmMYmJF3pl4+P97P/c57/5SaUorNstLB5kOND5UdYQiGKAI/CwPJRabcqVLV9KzTNg5iKcnYBNSF6gzrsJcA+o9cR3AiipD/wOkwz66qd+YmCWwhUK9rK2TerA0i14w4DSPjiScIomGAWm6zSPpk0a5KR51dgKBLiCF0BQCbVNmxKHB5gOOAt87AQi0rViTmnkZD2WdzVCk5OAlQ/hDqJHveAjAxX497uF0qACSFgiGE5zvA/gBc66qze0PoPrAjiIgV3IDmFMTQlNiSGJJPtbUdmLA55ebY5kQijEJUccfgrwEyH9AJWRkgQCJCkMqgSHFKdDXlOrmHNBz8Ql/7wQxw8nzhO889shNN1wpgC/E906Z9LZkqDbOLxAJQKE3KiQKsZ1SESXdnH46N5N7pJlJMtMZ5enMyoa0svlUCiPG1tfJBZqG9ts73vwbyNe35MJ7jBz98EHdQpePeJSKKKBkiLyESYJ1PB5OVIFV8JipKcyLjLAi3U2O0rHyuSAwU6x84u9k+AJen/H9NA22ex6WDu1CEhHSf+7a8Jkbk0EyhEc2LmzETx2VKneOSI7CbstQS4lKNQqtKFlLGYzVlDipHaaqEOpCStSNUDUaVovLqim4HNxukj4uaixKSZvgSMtQTQlSTY2gtDqqCmhqJan6O01IgBQUHyE+pUAGsA/+mBuF0kqdVlbVIDR3F811U78Q9ZPqBtvgq7meLy3VmExNqVW0OLwrvHu1nn8PUff59XCsZW06JYllDB1TnRYJnh3dt9bnLfDnx9rcCmG0+pShfqARok9HWtGp+OH9k/WBwkB+tNWrkCYaEPytftK52fmkGn5z6TcTbZsvi08ouS+bN8fpN1wAgdwr3chrTWbK/nMI4hvg97u18/BH8fEijH7/x9X4Jwh1CYK3sSAvodBoqm8dsK8QYRJiYmcjtmMUgbZNFQiA1ewjROFCanK2YKCrybI4LlMa+tIsbXP2tWhUKahKnRq1Opl1KtOoTgWPFk3KNCOA7yo43U//J7YztbIEAA==) format('woff2');}
+.fMONOB{font-family:'KMONOB','Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;font-weight:700;}
+
+</style>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></linearGradient>
+</defs>
+
+<rect x="0" y="12" width="160" height="40" rx="20" fill="#fbbf24" fill-opacity=".1" stroke="#fbbf24" stroke-opacity=".5"/>
+<circle cx="22" cy="32" r="5" fill="#fbbf24"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="36" y="37.5" class="fMONOB" font-size="15" fill="#fbbf24" letter-spacing="3">PROYECTOS</text>
+<rect x="176" y="31" width="1024" height="2" fill="url(#l)" opacity=".6"/>
+
+</svg>

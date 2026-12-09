@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="AHORA MISMO">
+<title>AHORA MISMO</title>
+<defs>
+<style>
+@font-face{font-family:'KMONOB';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAN4ABAAAAAABhgAAAMfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVEwAXBEICoRgg2kBNgIkAxQLFAAEIAVsByAMBxt5BCAuBuyW49RTL/EwzFIbaxkyjOdb3MJ4eH6t13PfzP6F+SFCBYwKFSm0iCqsEF2Exo2kVrWqVYH/WVf/oJlFOohL8AC8ziqGKIXozFJkdvstB6nKWeiOOwlZYLZpTf8DoMPussLJf/93U2+1DBIP8U4bixb1Ais6sIzTcNEUzL9YoAEGQsvm1SyNl0x1mUdfAAQaAUkIZSFQ01lXMU2sNEK2HP4cEKjpq78EaYfb6RvqgQIgNp+nVakXKJGO8ioAc4/TsQG6YhJAokqtAcCcKQCuobul2c9vJfsZgxGQ+qY6uisJoSKhtYTe0v5IdCgF+PsCPAUv5NpLEA3pLaRVAOkfZEKK5iBAQobWMoHWcrOApiqSBt1NJqOiYfgjLipF+jNc11RFLujjhfhzzUAVtEQTPAH/AshBJgkhJEmQZ1ml2tjYpSWuWXVQUWqSb8FmbEtg0I2oCzEjRgdq3vWiy48lRalIRVbktayWiiiyWjRRS4WiVCzfSG0u7XVbiabX4sh7+dhtFWLfsKf3bD7qz5G5w+JYk6TD+rji2O2FIEe35ActxThL0tWIHUnNCoBgu5Za9iwOmyuZ5BXixj2xqZZeW3B4kJaP/Y9r6vt114gWBud/0MQW6PXibefl57l+D+/2fey2683vrjVbUFmJW3CN+fXpPg99Dsy+yQ889t1rv9236AjU+vkZf+1+Lun8dnbqX+v14a9dpb1Zw0iM4rMOBK2inHD2UMYo+d2g6owwkezls/nMVyqWhGyDx0Ghnd0EMoFNJBEIJCKbIAZl/Xv2dhID/jdSaffz8qjjMz1sVcvxMaeE0Wek7dBandvdSXfiplu5XVTy7eA+h+NL80y5zn4dm+IId4rjk0lwHGjuI3S6muqW4ivyzbmOPgOb4U4QAATS2HxPg/IkNmP+V8myv+GL3LkKf4XPd/X6838ak74JDRIIKr5DWgXVeqUxtSSCyH4V89lRzaJEQ6BqkAwEnSuZIk3kVUkF0xQ0qjQbQriZ0vpOm6vpbopeSUEWITERUUNkhvgkxQTo9erm0yMN+IOu51Rf0h+XnwAA) format('woff2');}
+.fMONOB{font-family:'KMONOB','Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;font-weight:700;}
+
+</style>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient>
+</defs>
+
+<rect x="0" y="12" width="184" height="40" rx="20" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".5"/>
+<circle cx="22" cy="32" r="5" fill="#34d399"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="36" y="37.5" class="fMONOB" font-size="15" fill="#34d399" letter-spacing="3">AHORA MISMO</text>
+<rect x="200" y="31" width="1000" height="2" fill="url(#l)" opacity=".6"/>
+
+</svg>

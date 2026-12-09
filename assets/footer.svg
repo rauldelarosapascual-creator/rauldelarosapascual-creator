@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="Pie de página">
+<title>Pie de página</title>
+<defs>
+<style>
+@font-face{font-family:'KMONOB';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAQEABAAAAAAB6gAAAOqAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVEwAdBEICocchVYBNgIkA0ALIgAEIAVsByAMBxuqBVGUL8pxIF8l2HT+LciOYKIOYpD1MUsb44tLiWHtEeN7XdB/mbl+f2ZPezN73GKM96mUYnJQhA9S5yp3vnKIlEGkYubdrw0T3R22nSsiPsQt4g3PpHskMfuhE4ozBlyzLgxfkdT5D1tYCbf//73Td/+sbEz8XFso1D+nRgsofdoCTjDgsWlMoc4jK7E825bUXBA9ElE99bXnCEBAAQAYQkSEgEAPvWjBohUbyPEAKQEAAgKDDGGI+dqc2HvhFF1wwGFvW+wZGdgV2wIs11ZrF+MiBoMq3OogYFmBW/TxybX+D9eqEYAAbJBRoI8MIXIM6MCAAezy4SMXBPz6gqmO8HSJnowq9gxsC1gLcAhTCSUBDHBAhyFpgmcPXik5PH3MtdBiS622wUM+pQR+en5mlfXfmVq88tILzz320KY0ieAmoYQ6idLxPqAdZKBNQIddCg5DtNqWaCAEad65vNqnMC8GFPbtrGFu6WNW8/tq2YHjRdwdd4ZNYcP2uOnO12439tg7/fWrXNO3b/Hqly+Epo/hynus8UO8+kmx8fPnmIVMu1HY5DYdyAinX6NADl0jUNgW705FF1QjWCRmcWdzkhB92HXTt0dv5q7IWEotCdH1txh8qdlpOmRm4BWy0/th12DwgJH+8tLKzpZhmGQ8oownuvsBDN73ZFqk5VAbVH40jSf6h1waCPixuvMxGLJ9KP4+Quc5eLRik+DnZ52wByIpKzG7SCqUsQsrsVJFMKdQ1o/LEWpDItSOEEH9Ek4xwSCW+tDWsnjlSjsFj9SytbnNecwfhh3+YeaBLEpXx9t1rXV95dUVRR0nVSBtb+2XTsopIhjk1M/+zdZv3HuAmlq+jI80zjDI8c9pppbP4z2Nkg3SA8sBPEmCmUUps4iY5WZcIkLlJNchJhJiBkIMLERKQBdbF83Ns+6ji2PYzANa0FZXqnO6U15TspCVS6KV1T21ILcPNqLo/PDg0eoMlwyn3MZUIa+gBoFPstf607pHAAT9IPQX7+sHLAPCq2bGm2ZQ2CByoEK9F9ZAAaqyACz5PyudjrckTesJAmySXx41and9xt/cuT+AXx8fNAP8nvVjjv5ZMHGxqGAACL76wLbEY1s1A8FmGbO2TVHCEljubrHcbZo2YSqMYt9+EsAbBJSGcwzgOtjmacyYxyFfhVy2KgQF+XQlAnW2w88rCfQxz2knHLDZQUcddsQFS12w1wlH7bfOaSftdYoDgHSQcUDw4COl9tcBAAA=) format('woff2');}
+.fMONOB{font-family:'KMONOB','Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;font-weight:700;}
+
+</style>
+<linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".35"/></linearGradient>
+<linearGradient id="w2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".6" stop-color="#ec4899"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+</defs>
+
+<path d="M0 66 C99 32 198 100 300 66 C399 32 498 100 600 66 C699 32 798 100 900 66 C999 32 1098 100 1200 66 V160 H0Z" fill="url(#w1)"><animate attributeName="d" values="M0 66 C99 32 198 100 300 66 C399 32 498 100 600 66 C699 32 798 100 900 66 C999 32 1098 100 1200 66 V160 H0Z;M0 66 C99 100 198 32 300 66 C399 100 498 32 600 66 C699 100 798 32 900 66 C999 100 1098 32 1200 66 V160 H0Z;M0 66 C99 32 198 100 300 66 C399 32 498 100 600 66 C699 32 798 100 900 66 C999 32 1098 100 1200 66 V160 H0Z" dur="7s" repeatCount="indefinite"/></path>
+<path d="M0 94 C132 120 264 68 400 94 C532 120 664 68 800 94 C932 120 1064 68 1200 94 V160 H0Z" fill="url(#w2)" opacity=".85"><animate attributeName="d" values="M0 94 C132 120 264 68 400 94 C532 120 664 68 800 94 C932 120 1064 68 1200 94 V160 H0Z;M0 94 C132 68 264 120 400 94 C532 68 664 120 800 94 C932 68 1064 120 1200 94 V160 H0Z;M0 94 C132 120 264 68 400 94 C532 120 664 68 800 94 C932 120 1064 68 1200 94 V160 H0Z" dur="5s" repeatCount="indefinite"/></path>
+<text x="600.0" y="140" text-anchor="middle" class="fMONOB" font-size="15" fill="#ffffff" letter-spacing="4">DATOS · CÓDIGO · DECISIONES</text>
+
+</svg>
